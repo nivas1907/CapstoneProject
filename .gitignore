@@ -1,0 +1,5 @@
+# Ignore Terraform build artifacts
+.terraform/
+
+*.tfstate
+*.tfstate.backup
